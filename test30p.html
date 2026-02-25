@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>test30p</title>
+</head>
+<body>
+    <script>
+        let orders = ["Đơn hàng A", "Đơn hàng B", "Đơn hàng C", "Đơn hàng D", "Đơn hàng E"];
+        let revenue = [1500, 2800, 1200, -500, 3200];
+        let orderReports = [];
+
+        for (let i = 0; i < orders.length; i++) {
+            let reportLine = `${orders[i]} mang về ${revenue[i]} USD`;
+            console.log(reportLine);
+            orderReports.push(reportLine);
+        }
+
+        let totalRevenue = 0;
+        for (let i = 0; i < revenue.length; i++) {
+            if (revenue[i] > 0) {
+                totalRevenue += revenue[i];
+            }
+        }
+        
+        console.log(`Tổng doanh thu của các đơn hàng hợp lệ là: ${totalRevenue} USD`);
+    </script>
+</body>
+</html>
